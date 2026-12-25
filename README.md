@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.5.0
+## Descargar el launcher 0.5.1
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.0) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.1) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -33,8 +33,18 @@ En la ficha de Bruma, **Mis partidas** muestra la fecha del último guardado. Pa
 
 En **Logros** puedes consultar tus trofeos y el progreso de cada juego compatible.
 
+## Añadir Pokémon Bruma a Steam
+
+Instala Bruma y pulsa **Gestionar → Añadir a Steam** desde su ficha. El acceso abre el Game.exe de Pokémon Bruma directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado. Renegade todavía está en desarrollo.
+
+- **Windows con Steam abierto**. En Steam, abre «Añadir un producto que no es de Steam» si hace falta. Usa **Copiar ruta de Game.exe** en el launcher, pégala en **Examinar** y confirma la selección en Steam.
+- **Steam Deck con Steam abierto**. En modo escritorio, el launcher envía el juego a Steam. Si la herramienta del sistema no está disponible, utiliza la ruta que muestra el launcher.
+- **Steam cerrado**. El launcher crea el acceso con el nombre del juego. Si hay varios perfiles, elige el tuyo.
+
+Si Steam lo muestra como «Game», abre sus propiedades y ponle **Pokémon Bruma**. Pulsa **Comprobar acceso** en el launcher para preparar las imágenes y la plantilla del mando. Si ya lo ves en Steam, evita añadirlo de nuevo aunque el launcher tarde en detectarlo.
+
 ## Steam Deck
 
-1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos**. Mantén una versión de Proton instalada para Bruma y deja desactivada la compatibilidad forzada para el launcher.
-2. Cierra Steam desde **Steam → Salir**. En el launcher entra en **Steam Deck → Añadir launcher a Steam**. Elige tu perfil si hay varios. Si ya existe un acceso al mismo ejecutable, se reutiliza.
-3. Abre Steam y aplica la plantilla **Bruma - Velara** en el diseño del mando. Cada pulsación de L2 cambia la velocidad. En **Steam Deck → Editar controles** puedes elegir entre pulsar o mantener el gatillo. La guía **LEEME.txt** explica cómo aplicar tu plantilla personalizada.
+1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos** del launcher. El launcher funciona de forma nativa.
+2. En las propiedades del acceso a **Pokémon Bruma**, elige Proton en **Compatibilidad**. Si aparece **Copiar parámetros de lanzamiento** en el launcher, guarda los ajustes anteriores y pega la línea completa en los parámetros del juego antes de jugar para usar las mismas partidas.
+3. En el diseño del mando, aplica la plantilla **Bruma - Velara**. Cada pulsación de L2 cambia la velocidad. En **Steam Deck → Editar controles** puedes elegir entre pulsar o mantener el gatillo. La guía **LEEME.txt** explica cómo aplicar tu plantilla personalizada.
