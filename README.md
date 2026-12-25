@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.5.1
+## Descargar el launcher 0.5.2
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.1) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.1/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.2) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -35,13 +35,15 @@ En **Logros** puedes consultar tus trofeos y el progreso de cada juego compatibl
 
 ## Añadir Pokémon Bruma a Steam
 
-Instala Bruma y pulsa **Gestionar → Añadir a Steam** desde su ficha. El acceso abre el Game.exe de Pokémon Bruma directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado. Renegade todavía está en desarrollo.
+Instala Bruma y pulsa **Gestionar → Añadir a Steam** desde su ficha. El acceso abre el juego directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado.
 
-- **Windows con Steam abierto**. En Steam, abre «Añadir un producto que no es de Steam» si hace falta. Usa **Copiar ruta de Game.exe** en el launcher, pégala en **Examinar** y confirma la selección en Steam.
-- **Steam Deck con Steam abierto**. En modo escritorio, el launcher envía el juego a Steam. Si la herramienta del sistema no está disponible, utiliza la ruta que muestra el launcher.
+- **Windows con Steam abierto**. En Steam, abre «Añadir un producto que no es de Steam» si hace falta. Usa **Copiar ruta de Pokémon Bruma.exe** en el launcher, pégala en **Examinar** y confirma la selección en Steam.
+- **Steam Deck con Steam abierto**. En modo escritorio, el launcher envía una ficha con el nombre **Pokémon Bruma** y la ruta del juego. Si la herramienta del sistema no está disponible, utiliza la ruta que muestra el launcher.
 - **Steam cerrado**. El launcher crea el acceso con el nombre del juego. Si hay varios perfiles, elige el tuyo.
 
-Si Steam lo muestra como «Game», abre sus propiedades y ponle **Pokémon Bruma**. Pulsa **Comprobar acceso** en el launcher para preparar las imágenes y la plantilla del mando. Si ya lo ves en Steam, evita añadirlo de nuevo aunque el launcher tarde en detectarlo.
+Pulsa **Comprobar acceso** para preparar las imágenes y la plantilla del mando. Si ya ves el juego en Steam, evita añadirlo de nuevo aunque el launcher tarde en detectarlo.
+
+Si tu acceso aparece como «Game» o «Game.exe», puedes cambiarlo a **Pokémon Bruma** en las propiedades del juego sin salir de Steam. Si Steam ya está cerrado, pulsa **Gestionar → Añadir a Steam** para corregir el nombre sin perder el acceso ni sus ajustes.
 
 ## Steam Deck
 
