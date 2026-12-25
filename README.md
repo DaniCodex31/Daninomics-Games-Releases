@@ -1,13 +1,19 @@
 # Daninomics Games
 
-## Descargar el launcher 0.4.0
+## Descargar el launcher 0.5.0
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.4.0/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.4.0/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-Si ya usabas el launcher, ciérralo antes de cambiar de versión. En Windows, actualiza el acceso directo al nuevo ejecutable. En Steam Deck, mantén la misma ruta si lo añadiste a Steam. El juego y las partidas se guardan fuera de la carpeta del launcher.
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.0) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.0/SHA256SUMS.txt.sig)
+
+## Actualizar el launcher
+
+Si usas la versión 0.4.0 o una anterior, cierra el launcher y extrae el paquete completo en la misma ubicación. Conserva la ruta del ejecutable para mantener tus accesos. Los juegos y las partidas se guardan por separado.
+
+A partir de la 0.5.0, pulsa **Actualizar launcher** en la barra inferior para buscar la siguiente versión. Si hay una nueva, selecciona **Descargar y reiniciar**. El launcher comprueba la firma y la integridad del paquete antes de instalarlo.
 
 ## Biblioteca
 
@@ -15,11 +21,11 @@ Si ya usabas el launcher, ciérralo antes de cambiar de versión. En Windows, ac
 
 1. Selecciona la portada de Bruma. Pulsa **Descargar Bruma → Descargar e instalar**. Bruma 3.9.0 ocupa unos 404 MiB de descarga. El launcher comprueba la firma del catálogo y la integridad del paquete.
 2. Pulsa **Jugar**. Una vez instalado, puedes jugar sin conexión.
-3. Un punto amarillo en **Actualizar** indica que hay una versión más reciente. Pulsa el botón para consultar GitHub y confirma con **Actualizar ahora**. Si ya tienes la última versión, verás un mensaje de confirmación.
-
-**Actualizar** comprueba la versión del juego. Para actualizar el launcher, descarga el paquete de tu plataforma desde esta página.
+3. Pulsa **Actualizar** en la ficha para comprobar la versión del juego. Un punto amarillo indica que hay una nueva. Confirma con **Actualizar ahora**.
 
 También puedes usar **Gestionar → Instalar desde un ZIP** para seleccionar el [ZIP de Bruma 3.9.0](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/bruma-v3.9.0/Bruma-3.9.0.zip) sin extraerlo.
+
+Para liberar espacio, cierra Bruma y elige **Gestionar → Desinstalar**. Tras confirmar, el launcher hace una copia de las partidas y elimina la instalación actual y la anterior. Conserva tus guardados, copias, logros y controles. Puedes volver a instalar el juego desde la biblioteca.
 
 ## Partidas y logros
 
@@ -29,8 +35,6 @@ En **Logros** puedes consultar tus trofeos y el progreso de cada juego compatibl
 
 ## Steam Deck
 
-En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos**. Añade el launcher a Steam como juego externo una sola vez. Deja desactivada la opción de forzar Proton para el launcher y conserva una versión de Proton instalada para el juego.
-
-En **Steam Deck → Editar controles** puedes personalizar la plantilla de Bruma. La guía **LEEME.txt** incluida en el paquete explica cómo instalarla y aplicarla desde Steam.
-
-[Ver las notas de la versión y las sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.4.0)
+1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos**. Mantén una versión de Proton instalada para Bruma y deja desactivada la compatibilidad forzada para el launcher.
+2. Cierra Steam desde **Steam → Salir**. En el launcher entra en **Steam Deck → Añadir launcher a Steam**. Elige tu perfil si hay varios. Si ya existe un acceso al mismo ejecutable, se reutiliza.
+3. Abre Steam y aplica la plantilla **Bruma - Velara** en el diseño del mando. Cada pulsación de L2 cambia la velocidad. En **Steam Deck → Editar controles** puedes elegir entre pulsar o mantener el gatillo. La guía **LEEME.txt** explica cómo aplicar tu plantilla personalizada.
