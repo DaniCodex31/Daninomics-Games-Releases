@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.6.2
+## Descargar el launcher 0.6.3
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.3/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.3/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.2) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.3) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.3/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.3/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -37,7 +37,7 @@ Para llevar una partida a otro dispositivo, cierra Bruma y abre **Mis partidas �
 
 ## Añadir Pokémon Bruma a Steam
 
-Instala Bruma y pulsa **Gestionar → Añadir a Steam** desde su ficha. El acceso abre el juego directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado.
+En la pestaña **Steam Deck**, busca la fila de Bruma y pulsa **Añadir a Steam**. También puedes hacerlo desde **Gestionar** en la biblioteca. El acceso abre el juego directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado.
 
 - **Windows con Steam abierto**. En Steam, abre «Añadir un producto que no es de Steam» si hace falta. Usa **Copiar ruta de Pokémon Bruma.exe** en el launcher, pégala en **Examinar** y confirma la selección en Steam.
 - **Steam Deck con Steam abierto**. En modo escritorio, el launcher envía una ficha con el nombre **Pokémon Bruma** y la ruta del juego. Si la herramienta del sistema no está disponible, utiliza la ruta que muestra el launcher.
@@ -48,6 +48,8 @@ Pulsa **Comprobar acceso** para preparar las imágenes y la plantilla del mando.
 Si tu acceso aparece como «Game» o «Game.exe», puedes cambiarlo a **Pokémon Bruma** en las propiedades del juego sin salir de Steam. Si Steam ya está cerrado, pulsa **Gestionar → Añadir a Steam** para corregir el nombre sin perder el acceso ni sus ajustes.
 
 ## Steam Deck
+
+Cada juego tiene su propia fila con la portada y el estado. Si aún no tienes Bruma, **Ir a instalar** abre su ficha. Tras instalarlo, verás su versión y podrás elegir **Añadir a Steam** o **Editar controles**. Con la cruceta, pulsa izquierda o derecha para cambiar de acción y abajo para pasar a **Ver avance** de Renegade.
 
 1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos** del launcher. El launcher funciona de forma nativa.
 2. En las propiedades del acceso a **Pokémon Bruma**, elige Proton en **Compatibilidad**. Si aparece **Copiar parámetros de lanzamiento** en el launcher, guarda los ajustes anteriores y pega la línea completa en los parámetros del juego antes de jugar para usar las mismas partidas.
