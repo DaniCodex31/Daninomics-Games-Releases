@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.6.1
+## Descargar el launcher 0.6.2
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.1) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.2) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.2/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -51,7 +51,7 @@ Si tu acceso aparece como «Game» o «Game.exe», puedes cambiarlo a **Pokémon
 
 1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos** del launcher. El launcher funciona de forma nativa.
 2. En las propiedades del acceso a **Pokémon Bruma**, elige Proton en **Compatibilidad**. Si aparece **Copiar parámetros de lanzamiento** en el launcher, guarda los ajustes anteriores y pega la línea completa en los parámetros del juego antes de jugar para usar las mismas partidas.
-3. En el diseño del mando, elige **Plantillas → Bruma - Velara → Aplicar** para usar los controles predeterminados.
+3. Cierra Bruma y abre el launcher directamente desde el escritorio. Si hay un único acceso sin diseño y Steam está cerrado, el launcher aplica el perfil activo automáticamente. Si ves **Nuevos controles para Bruma**, pulsa **Aplicar al juego** o **Reiniciar Steam y aplicar**. Guarda y cierra las demás partidas antes del reinicio.
 
 ### Controles de Bruma
 
@@ -74,6 +74,8 @@ R4 queda libre y el diario no tiene un botón asignado. Al abrir el launcher act
 
 1. En el launcher entra en **Steam Deck → Editar controles → Perfiles → Crear perfil**. El nuevo perfil copia los botones del que estás viendo. Si ya tenías una configuración personalizada, se conserva como **Mis controles**.
 2. Elige un nombre, ajusta los botones y pulsa **Guardar cambios**. Pulsa **Usar perfil** para activarlo. El launcher recuerda tu elección en ese dispositivo.
-3. La primera vez, aplica **Bruma - Mis controles** en Steam. En una Deck con una única instalación de Steam, el launcher actualiza esa plantilla al cambiar de perfil. Si tienes varias instalaciones, elige la que corresponda. Para volver al original sin perder tus ajustes, pulsa **Usar** junto a **Predeterminado** en el launcher.
+3. Si tienes varias cuentas o accesos, elige el que usas para jugar. Para volver al original sin perder tus ajustes, pulsa **Usar** junto a **Predeterminado**.
 
-Si Steam sigue usando un diseño anterior, reinícialo. Si guardó una copia independiente, vuelve a aplicar la plantilla elegida desde el diseño del mando.
+Si el juego sigue usando otros controles, entra en **Steam Deck → Editar controles → Aplicar al juego** en el launcher. Se guarda una copia de la configuración antes de cambiar el diseño. Para probar el perfil predeterminado, pulsa **☰ Start** estando quieto en el mapa.
+
+El reinicio automático de Steam requiere abrir el launcher directamente desde el escritorio de la Deck. Si tienes varias instalaciones de Steam, aplica los controles con Steam cerrado.
