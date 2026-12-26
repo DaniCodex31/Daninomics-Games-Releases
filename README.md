@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.6.0
+## Descargar el launcher 0.6.1
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.0) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.1) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.1/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -61,10 +61,14 @@ Si tu acceso aparece como «Game» o «Game.exe», puedes cambiarlo a **Pokémon
 | A | Confirmar |
 | B | Correr |
 | X | Volver |
-| Y o R2 | Usar el objeto asignado |
+| Y | Usar el objeto asignado |
+| R1 | Vuelo (tecla S) |
+| R2 | PokéRadar (tecla R) |
 | L2 | Avanzar una velocidad por pulsación, sin mantener el gatillo. El ciclo es ×1 → ×2 → ×2,5 → ×1. |
 
-R4 queda libre y el diario no tiene un botón asignado. Al abrir el launcher actualizado en Steam Deck se renuevan las plantillas oficiales anteriores que reconoce. Se conservan las personalizaciones.
+**Compatibilidad de Vuelo y PokéRadar**. Bruma 3.9.0 aún no incluye estos atajos de campo. Para usarlos necesitas una versión del juego que reconozca las teclas S y R y haber desbloqueado la función correspondiente.
+
+R4 queda libre y el diario no tiene un botón asignado. Al abrir el launcher actualizado en Steam Deck se renuevan las plantillas oficiales anteriores que reconoce. Se conservan las personalizaciones. En un perfil personalizado puedes elegir **R1 → Vuelo** y **R2 → PokéRadar** en el editor.
 
 ### Crear y elegir perfiles
 
