@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.5.2
+## Descargar el launcher 0.6.0
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.5.2) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.5.2/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.0) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.0/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -33,6 +33,8 @@ En la ficha de Bruma, **Mis partidas** muestra la fecha del último guardado. Pa
 
 En **Logros** puedes consultar tus trofeos y el progreso de cada juego compatible.
 
+Para llevar una partida a otro dispositivo, cierra Bruma y abre **Mis partidas → Copias en Google Drive**. En esta versión la transferencia se hace desde el navegador. Sube el archivo de la partida, descárgalo en el otro equipo y elige **Importar archivo** con una ranura libre.
+
 ## Añadir Pokémon Bruma a Steam
 
 Instala Bruma y pulsa **Gestionar → Añadir a Steam** desde su ficha. El acceso abre el juego directamente. Si ya tenías un acceso a Danimomics Games, se mantiene por separado.
@@ -49,4 +51,25 @@ Si tu acceso aparece como «Game» o «Game.exe», puedes cambiarlo a **Pokémon
 
 1. En Dolphin, comprueba el permiso de ejecución en **Propiedades → Permisos** del launcher. El launcher funciona de forma nativa.
 2. En las propiedades del acceso a **Pokémon Bruma**, elige Proton en **Compatibilidad**. Si aparece **Copiar parámetros de lanzamiento** en el launcher, guarda los ajustes anteriores y pega la línea completa en los parámetros del juego antes de jugar para usar las mismas partidas.
-3. En el diseño del mando, aplica la plantilla **Bruma - Velara**. Cada pulsación de L2 cambia la velocidad. En **Steam Deck → Editar controles** puedes elegir entre pulsar o mantener el gatillo. La guía **LEEME.txt** explica cómo aplicar tu plantilla personalizada.
+3. En el diseño del mando, elige **Plantillas → Bruma - Velara → Aplicar** para usar los controles predeterminados.
+
+### Controles de Bruma
+
+| Botón | Acción |
+| --- | --- |
+| ☰ Start | Abrir el menú |
+| A | Confirmar |
+| B | Correr |
+| X | Volver |
+| Y o R2 | Usar el objeto asignado |
+| L2 | Avanzar una velocidad por pulsación, sin mantener el gatillo. El ciclo es ×1 → ×2 → ×2,5 → ×1. |
+
+R4 queda libre y el diario no tiene un botón asignado. Al abrir el launcher actualizado en Steam Deck se renuevan las plantillas oficiales anteriores que reconoce. Se conservan las personalizaciones.
+
+### Crear y elegir perfiles
+
+1. En el launcher entra en **Steam Deck → Editar controles → Perfiles → Crear perfil**. El nuevo perfil copia los botones del que estás viendo. Si ya tenías una configuración personalizada, se conserva como **Mis controles**.
+2. Elige un nombre, ajusta los botones y pulsa **Guardar cambios**. Pulsa **Usar perfil** para activarlo. El launcher recuerda tu elección en ese dispositivo.
+3. La primera vez, aplica **Bruma - Mis controles** en Steam. En una Deck con una única instalación de Steam, el launcher actualiza esa plantilla al cambiar de perfil. Si tienes varias instalaciones, elige la que corresponda. Para volver al original sin perder tus ajustes, pulsa **Usar** junto a **Predeterminado** en el launcher.
+
+Si Steam sigue usando un diseño anterior, reinícialo. Si guardó una copia independiente, vuelve a aplicar la plantilla elegida desde el diseño del mando.
