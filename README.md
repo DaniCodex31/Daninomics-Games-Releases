@@ -19,11 +19,11 @@ A partir de la 0.5.0, pulsa **Actualizar launcher** en la barra inferior para bu
 
 **Pokémon Bruma** se puede descargar y jugar. **Pokémon Renegade** está en desarrollo. Su ficha incluye la sinopsis y una galería de ilustraciones.
 
-1. Selecciona la portada de Bruma. Pulsa **Descargar Bruma → Descargar e instalar**. Bruma 3.9.0 ocupa unos 404 MiB de descarga. El launcher comprueba la firma del catálogo y la integridad del paquete.
+1. Selecciona la portada de Bruma. Pulsa **Descargar Bruma → Descargar e instalar**. Bruma 3.10.0 ocupa unos 751 MiB de descarga. El launcher comprueba la firma del catálogo y la integridad del paquete.
 2. Pulsa **Jugar**. Una vez instalado, puedes jugar sin conexión.
 3. Pulsa **Actualizar** en la ficha para comprobar la versión del juego. Un punto amarillo indica que hay una nueva. Confirma con **Actualizar ahora**.
 
-También puedes usar **Gestionar → Instalar desde un ZIP** para seleccionar el [ZIP de Bruma 3.9.0](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/bruma-v3.9.0/Bruma-3.9.0.zip) sin extraerlo.
+También puedes usar **Gestionar → Instalar desde un ZIP** para seleccionar el [ZIP de Bruma 3.10.0](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/bruma-v3.10.0/Bruma-3.10.0.zip) sin extraerlo.
 
 Para liberar espacio, cierra Bruma y elige **Gestionar → Desinstalar**. Tras confirmar, el launcher hace una copia de las partidas y elimina la instalación actual y la anterior. Conserva tus guardados, copias, logros y controles. Puedes volver a instalar el juego desde la biblioteca.
 
@@ -68,7 +68,7 @@ Cada juego tiene su propia fila con la portada y el estado. Si aún no tienes Br
 | R2 | PokéRadar (tecla R) |
 | L2 | Avanzar una velocidad por pulsación, sin mantener el gatillo. El ciclo es ×1 → ×2 → ×2,5 → ×1. |
 
-**Compatibilidad de Vuelo y PokéRadar**. Bruma 3.9.0 aún no incluye estos atajos de campo. Para usarlos necesitas una versión del juego que reconozca las teclas S y R y haber desbloqueado la función correspondiente.
+**Compatibilidad de Vuelo y PokéRadar**. Desde Bruma 3.10.0 puedes usar las teclas S y R cuando hayas desbloqueado la función correspondiente.
 
 R4 queda libre y el diario no tiene un botón asignado. Al abrir el launcher actualizado en Steam Deck se renuevan las plantillas oficiales anteriores que reconoce. Se conservan las personalizaciones. En un perfil personalizado puedes elegir **R1 → Vuelo** y **R2 → PokéRadar** en el editor.
 
