@@ -19,11 +19,11 @@ A partir de la 0.5.0, pulsa **Actualizar launcher** en la barra inferior para bu
 
 **Pokémon Bruma** se puede descargar y jugar. **Pokémon Renegade** está en desarrollo. Su ficha incluye la sinopsis y una galería de ilustraciones.
 
-1. Selecciona la portada de Bruma. Pulsa **Descargar Bruma → Descargar e instalar**. Bruma 3.10.3 ocupa unos 850 MiB de descarga. El launcher comprueba la firma del catálogo y la integridad del paquete.
+1. Selecciona la portada de Bruma. Pulsa **Descargar Bruma → Descargar e instalar**. Bruma 3.10.4 ocupa unos 850 MiB de descarga. El launcher comprueba la firma del catálogo y la integridad del paquete.
 2. Pulsa **Jugar**. Una vez instalado, puedes jugar sin conexión.
 3. Pulsa **Actualizar** en la ficha para comprobar la versión del juego. Un punto amarillo indica que hay una nueva. Confirma con **Actualizar ahora**.
 
-También puedes usar **Gestionar → Instalar desde un ZIP** para seleccionar el [ZIP de Bruma 3.10.3](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/bruma-v3.10.3/Bruma-3.10.3.zip) sin extraerlo.
+También puedes usar **Gestionar → Instalar desde un ZIP** para seleccionar el [ZIP de Bruma 3.10.4](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/bruma-v3.10.4/Bruma-3.10.4.zip) sin extraerlo.
 
 Para liberar espacio, cierra Bruma y elige **Gestionar → Desinstalar**. Tras confirmar, el launcher hace una copia de las partidas y elimina la instalación actual y la anterior. Conserva tus guardados, copias, logros y controles. Puedes volver a instalar el juego desde la biblioteca.
 
