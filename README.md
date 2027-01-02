@@ -1,13 +1,13 @@
 # Daninomics Games
 
-## Descargar el launcher 0.6.4
+## Descargar el launcher 0.6.5
 
 | Plataforma | Descarga | Primer inicio |
 | --- | --- | --- |
-| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.4/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
-| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.4/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
+| Windows x64 | [Descargar ZIP](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.5/Daninomics-Games-Windows-x64.zip) | Extrae la carpeta completa y abre **Danimomics Games Launcher.exe**. |
+| Steam Deck | [Descargar TAR.GZ](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.5/Daninomics-Games-Steam-Deck-x64.tar.gz) | En modo escritorio, extrae el archivo en la memoria interna y abre **Danimomics-Games**. |
 
-[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.4) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.4/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.4/SHA256SUMS.txt.sig)
+[Notas de la versión](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/tag/launcher-v0.6.5) · [Sumas SHA-256](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.5/SHA256SUMS.txt) · [Firma de las sumas](https://github.com/DaniCodex31/Daninomics-Games-Releases/releases/download/launcher-v0.6.5/SHA256SUMS.txt.sig)
 
 ## Actualizar el launcher
 
@@ -73,7 +73,7 @@ Cada juego tiene su propia fila con la portada y el estado. Si aún no tienes Br
 
 En **Luchar**, mantén **X** para consultar el movimiento. Los atajos de campo requieren haber desbloqueado la función correspondiente. Desde Bruma 3.10.0 puedes asignar las teclas S y R a Vuelo y PokéRadar en un perfil personalizado.
 
-El launcher 0.6.4 actualiza las plantillas oficiales que reconoce y conserva tus perfiles personalizados. Si **X** cancela o **☰ Start** abre el diario, elige **Predeterminado** en **Steam Deck → Editar controles → Perfiles** y pulsa **Aplicar al juego**. Si también cambiaste los botones en Bruma, abre **Opciones → Juego → Botones del mando**, pulsa arriba y guarda la partida.
+El launcher 0.6.5 actualiza las plantillas oficiales que reconoce y conserva tus perfiles personalizados. Si **X** cancela o **☰ Start** abre el diario, elige **Predeterminado** en **Steam Deck → Editar controles → Perfiles** y pulsa **Aplicar al juego**. Si también cambiaste los botones en Bruma, abre **Opciones → Juego → Botones del mando**, pulsa arriba y guarda la partida.
 
 ### Crear y elegir perfiles
 
